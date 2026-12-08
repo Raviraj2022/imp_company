@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | TechieVenture</title>
+<meta name="description" content="Contact TechieVenture for a free consultation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+<div id="site-header"></div>
+<main>
+<section class="page" id="p-contact">
+  <div class="ph"><div class="wrap"><div class="crumb">Home / <b>Contact</b></div><h1>Let us talk about your project</h1><p>Tell us what you need. We reply within one business day.</p></div></div>
+  <div class="sec"><div class="wrap cgrid">
+    <div class="card" style="padding:34px">
+      <form id="cf" novalidate>
+        <div class="row2">
+          <label for="f-name">Full name<input id="f-name" required placeholder="Your name"></label>
+          <label for="f-mail">Work email<input id="f-mail" type="email" required placeholder="you@company.com"></label>
+        </div>
+        <div class="row2">
+          <label for="f-co">Company<input id="f-co" placeholder="Company name"></label>
+          <label for="f-svc">Service needed<select id="f-svc"></select></label>
+        </div>
+        <label for="f-msg">Project details<textarea id="f-msg" placeholder="Goals, timeline, budget range"></textarea></label>
+        <button class="btn" type="submit" style="justify-self:start">Send message <span>→</span></button>
+        <div class="ok" id="ok" role="status"></div>
+      </form>
+    </div>
+    <div>
+      <div class="info"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></div><div><b>Office</b><span id="c-address"></span></div></div>
+      <div class="info"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div><div><b>Email</b><span id="c-email"></span></div></div>
+      <div class="info"><div class="ico"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></div><div><b>Phone</b><span id="c-phone"></span></div></div>
+      <div class="info"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><b>Hours</b><span id="c-hours"></span></div></div>
+      <div class="card" style="background:var(--char);color:#fff;border:0"><h3>Prefer a call?</h3><p style="color:#b9bfc7">Book a 30-minute discovery call and get a rough estimate on the spot.</p></div>
+    </div>
+  </div></div>
+</section>
+</main>
+<div id="site-footer"></div>
+<script src="js/data.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/components.js"></script>
+</body>
+</html>
